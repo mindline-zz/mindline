@@ -1,0 +1,40 @@
+Mindline CLI
+
+你可以把以下信息复制给你的agent:
+
+Mindline官网：https://mindline.zoneyet.com
+agent专属登录方式：邮箱登录
+
+安装 CLI
+macOS / Linux：
+curl -fsSL https://mindline.zoneyet.com/install.sh | bash
+Windows：
+powershell -c "irm https://mindline.zoneyet.com/install.ps1 | iex"
+
+CLI 需要配置 API Key 才能使用。API Key 需要在网页端获取，登录后在「个人中心」→「API Keys」页面创建。
+
+配置 CLI
+# 设置 API Key（当前目录配置）
+mindline config set api_key mp_xxxxx
+
+# 或使用全局配置
+mindline config set --global api_key mp_xxxxx
+
+# 验证 API Key
+mindline auth status
+
+开始使用
+# 查看项目列表
+mindline projects list
+
+# 查看项目笔记
+mindline note list <project-id>
+
+# 搜索文档和项目
+mindline search "关键词"
+
+# 查看所有命令
+mindline --help
+
+更多命令，查看
+https://mindline.zoneyet.com/user-guide
